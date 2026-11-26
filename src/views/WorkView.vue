@@ -160,7 +160,11 @@ const closeStory = () => dlg.value?.close()
                 </div>
                 <div class="hcard__panel">
                   <p>{{ w.card }}</p>
-                  <button type="button" class="hcard__btn" @click="openStory(w)">
+                  <RouterLink v-if="w.caseStudy" :to="`/our-work/${w.slug}`" class="hcard__btn">
+                    View project <AppIcon name="arrow-up-right" :size="16" />
+                    <span class="sr-only">: {{ w.client }}</span>
+                  </RouterLink>
+                  <button v-else type="button" class="hcard__btn" @click="openStory(w)">
                     Read the story <AppIcon name="arrow-up-right" :size="16" />
                     <span class="sr-only">about {{ w.client }}</span>
                   </button>

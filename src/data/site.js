@@ -316,15 +316,62 @@ export const work = [
     slug: 'greater-springfield-rsl',
     client: 'Greater Springfield RSL Sub-Branch',
     title: 'ANZAC Day 2026',
-    eyebrow: 'Event documentation • Greater Springfield, Queensland',
+    eyebrow: 'Campaign creative + event video • Greater Springfield, Queensland',
     card: 'Full-event visual coverage of Greater Springfield RSL’s 2026 ANZAC Day program, documenting the commemorative and community elements of the day.',
     story: [
       'Catch Global provided visual documentation for the Greater Springfield RSL Sub-Branch’s ANZAC Day 2026 event program. The day included the inaugural veterans march into Brighton Homes Arena and the ANZAC Day AFL Cup involving Australian Defence Force and Queensland Fire and Rescue teams.',
       'The coverage focused on preserving the event as a complete visual record, capturing the formal program, community participation and key moments across the day.',
     ],
-    deliverables: ['Full-event video coverage', 'Key program and community moments', 'Post-event visual documentation'],
+    deliverables: ['Pre-event invitation artwork', '“What to expect” social carousel (5 slides)', 'Veterans march promo reel', 'Full-event video coverage', 'Event highlight reels', 'Post-event visual documentation'],
     links: [{ label: 'Greater Springfield RSL on Facebook', href: 'https://www.facebook.com/GreaterSpringfieldRSL/' }],
-    tags: ['media'],
+    tags: ['media', 'brand'],
+    // Full project page at /our-work/greater-springfield-rsl. Visuals supplied
+    // 26 Nov 2026 from the team's Google Drive folder (originals stay there;
+    // web exports in public/work/gsrsl-anzac-2026/).
+    caseStudy: {
+      intro: 'A campaign that ran from invitation to highlight reel: Catch Global built the pre-event social content that told the community what to expect, then filmed the day and turned it into short-form reels.',
+      facts: [
+        { label: 'Client', value: 'Greater Springfield RSL Sub-Branch' },
+        { label: 'Event', value: 'ANZAC Day, 25 April 2026' },
+        { label: 'Venue', value: 'Brighton Homes Arena, Springfield' },
+        { label: 'Scope', value: 'Campaign creative, video production, social content' },
+      ],
+      phases: [
+        {
+          step: '01',
+          title: 'Invite the community',
+          text: 'The campaign opened with an invitation poster for ANZAC Day 2026, setting the date, the venue and the message for the day: remembrance and community. Honour the past, support the present and build the future.',
+        },
+        {
+          step: '02',
+          title: 'Show what to expect',
+          text: 'A five-part “What to expect on ANZAC Day” carousel walked families through the program before they arrived: the dawn service, the veterans march, the ceremonial tribute, family activities and the ANZAC Day AFL Cup between the ADF Lions and the QFR Bears. Painted-style artwork kept the series respectful and consistent.',
+        },
+        {
+          step: '03',
+          title: 'Build momentum for the march',
+          text: 'A promo reel marked a first for the area: the veterans march into Brighton Homes Arena. It combined historical-style footage with the local route to present the march as a proud moment for Greater Springfield.',
+        },
+        {
+          step: '04',
+          title: 'Capture the day',
+          text: 'On the day, the team filmed the formal program and the community moments around it: the Last Post, the march into the arena, the flyover, the AFL Cup matches and the trophy presentation. The footage was edited into short highlight reels for the RSL’s social channels.',
+        },
+      ],
+      invitation: { src: '/work/gsrsl-anzac-2026/invitation', alt: 'ANZAC Day 2026 invitation poster: 25 April, Brighton Homes Arena. Join us for a day of remembrance and community.' },
+      carousel: [
+        { src: '/work/gsrsl-anzac-2026/carousel-1', title: 'Dawn Service', alt: 'Carousel slide: What to expect on ANZAC Day, Dawn Service. A painted light horseman with the Australian flag on the beach at dawn.' },
+        { src: '/work/gsrsl-anzac-2026/carousel-2', title: 'Veterans March', alt: 'Carousel slide: Veterans March. Painted veterans and service members marching with flags.' },
+        { src: '/work/gsrsl-anzac-2026/carousel-3', title: 'Ceremonial Tribute', alt: 'Carousel slide: Ceremonial Tribute. Service members saluting at the memorial with wreaths.' },
+        { src: '/work/gsrsl-anzac-2026/carousel-4', title: 'Family Activities', alt: 'Carousel slide: Family Activities. A young child waving a small Australian flag as the march passes.' },
+        { src: '/work/gsrsl-anzac-2026/carousel-5', title: 'AFL Cup', alt: 'Carousel slide: AFL Cup, ADF Lions versus QFR Bears. Teams running through a Lest We Forget banner.' },
+      ],
+      reels: [
+        { src: '/work/gsrsl-anzac-2026/march.mp4', poster: '/work/gsrsl-anzac-2026/march-poster.webp', title: 'Veterans march promo', note: 'Pre-event · 34 sec' },
+        { src: '/work/gsrsl-anzac-2026/reel-1.mp4', poster: '/work/gsrsl-anzac-2026/reel-1-poster.webp', title: 'ANZAC Day highlights', note: 'Event reel 01 · 38 sec' },
+        { src: '/work/gsrsl-anzac-2026/reel-2.mp4', poster: '/work/gsrsl-anzac-2026/reel-2-poster.webp', title: 'AFL Cup match & trophy', note: 'Event reel 02 · 15 sec' },
+      ],
+    },
   },
   {
     slug: 'bangladesh-association-brisbane',

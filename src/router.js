@@ -1,5 +1,5 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import { seo } from './data/site'
+import { seo, work } from './data/site'
 
 const routes = [
   { path: '/', name: 'home', component: () => import('./views/HomeView.vue') },
@@ -7,6 +7,7 @@ const routes = [
   { path: '/services', name: 'services', component: () => import('./views/ServicesView.vue') },
   { path: '/technology', name: 'technology', component: () => import('./views/TechnologyView.vue') },
   { path: '/our-work', name: 'work', component: () => import('./views/WorkView.vue') },
+  { path: '/our-work/:slug', name: 'work-detail', component: () => import('./views/WorkDetailView.vue') },
   { path: '/team', name: 'team', component: () => import('./views/TeamView.vue') },
   { path: '/contact', name: 'contact', component: () => import('./views/ContactView.vue') },
   { path: '/privacy', name: 'privacy', component: () => import('./views/PrivacyView.vue') },
@@ -44,7 +45,11 @@ function setMeta(selector, attr, value) {
 }
 
 router.afterEach((to) => {
-  const meta = seo[to.path] || { title: 'Page not found | Catch Global', description: seo['/'].description }
+  const project = to.name === 'work-detail' && work.find((w) => w.slug === to.params.slug)
+  const meta = seo[to.path] || (project && {
+    title: `${project.client}${project.title ? ' — ' + project.title : ''} | Our Work | Catch Global`,
+    description: project.card,
+  }) || { title: 'Page not found | Catch Global', description: seo['/'].description }
   document.title = meta.title
   setMeta('meta[name="description"]', 'content', meta.description)
   setMeta('meta[property="og:title"]', 'content', meta.title)
