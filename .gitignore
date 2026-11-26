@@ -34,6 +34,3 @@ dist-ssr
 # Never publish internal documents from public/ (the build pack lives in docs/)
 public/*.docx
 public/*.pdf
-
-# Full-size cover originals (50+ MB); web exports live in public/products/
-docs/brand/project-covers/

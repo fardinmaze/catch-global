@@ -337,7 +337,7 @@ export const work = [
       'The project expanded the Australian media portfolio from post-event documentation into live digital delivery.',
     ],
     deliverables: ['Event video documentation', 'Live streaming', 'Digital content capture for post-event use'],
-    links: [{ label: 'BAB on Facebook', href: 'https://www.facebook.com/groups/1432201676865766/' }],
+    links: [],
     tags: ['media'],
   },
   {
