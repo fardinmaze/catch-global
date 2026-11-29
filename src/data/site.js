@@ -1146,7 +1146,7 @@ export const team = {
       label: 'Business Development',
       people: [
         { name: 'Aditto Baidya Alok', role: 'Business Development Lead', bio: 'Leads business development and client partnerships.' },
-        { name: 'Md. Saqib Rahman', photo: '/team/md-saqib-rahman.webp', role: 'Business Development Manager', bio: 'Business development, client relationships and new opportunities for Catch Global.' },
+        { name: 'Md. Saqib Rahman', role: 'Business Development Manager', bio: 'Business development, client relationships and new opportunities for Catch Global.' },
         { name: 'Nusrat Jahan Nova', role: 'Project Coordinator', bio: 'Project coordination within the Business Development team.' },
         { name: 'Afrin Shanaz Asha', role: 'Project Coordinator', bio: 'Project coordination within the Business Development team.' },
         { name: 'Nure Sanjida', role: 'Project Coordinator', bio: 'Project coordination within the Business Development team.' },
