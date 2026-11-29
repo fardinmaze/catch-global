@@ -3,7 +3,7 @@ import { ref, computed, onMounted, onUnmounted, nextTick, watch } from 'vue'
 import { work, workFilters, home } from '../data/site'
 import AppIcon from '../components/AppIcon.vue'
 import PageHero from '../components/PageHero.vue'
-import ClientStrip from '../components/ClientStrip.vue'
+import LogoTicker from '../components/LogoTicker.vue'
 import CtaBand from '../components/CtaBand.vue'
 
 const heroBlobs = [
@@ -122,7 +122,7 @@ const closeStory = () => dlg.value?.close()
         </div>
       </template>
     </PageHero>
-    <ClientStrip />
+    <LogoTicker />
 
     <section class="section">
       <div class="container">

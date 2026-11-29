@@ -1071,6 +1071,29 @@ export const clients = [
   'SCIREX',
 ]
 
+// Logo ticker on Our Work (added 29 Nov 2026 at the client's request). Client
+// logos were taken from each client's own website (GSRSL: its Facebook page);
+// product logos from the product teams' files. Trimmed webp in public/logos/.
+// `badge` marks square/round marks that need more height than wordmarks;
+// `wide` lets very long wordmarks use more width.
+export const logoTicker = {
+  clients: [
+    { name: 'Multicultural Mailer', logo: '/logos/multicultural-mailer.webp' },
+    { name: 'Greater Springfield RSL Sub-Branch', logo: '/logos/gsrsl.webp', badge: true },
+    { name: 'Bangladesh Association in Brisbane', logo: '/logos/bab.webp' },
+    { name: 'Fully Promoted (Springfield & Tingalpa)', logo: '/logos/fully-promoted.webp' },
+    { name: 'Spice Dine', logo: '/logos/spice-dine.webp', badge: true },
+    { name: 'BALANTI', logo: '/logos/balanti.webp' },
+    { name: 'SCIREX', logo: '/logos/scirex.webp' },
+  ],
+  products: [
+    { name: 'SMICEE', logo: '/logos/smicee.webp' },
+    { name: 'NextCart', logo: '/logos/nextcart.webp' },
+    { name: 'QuickCV', logo: '/logos/quickcv.webp' },
+    { name: 'ConnectAuz', logo: '/logos/connectauz.svg', wide: true },
+  ],
+}
+
 export const workFilters = [
   { id: 'all', label: 'All work' },
   { id: 'media', label: 'Media & documentation' },
