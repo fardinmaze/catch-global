@@ -42,7 +42,7 @@ default → hover (colour fill sweeps in, arrow nudges, lift/shadow) → active 
 | Live domain, then add sitemap + absolute OG/schema URLs | `index.html`, `public/robots.txt` |
 | Approved project images (covers are typographic placeholders) | `WorkCard.vue` |
 | Product cover art is in (`public/products/`, originals in `docs/brand/project-covers/`); screenshots can be added later | `ProductCard.vue` |
-| Team: photos shown for Leadership & Operations only (7, in `public/team/`; originals in `docs/team-photos/`). Technology and Creative use initials cards by request. Bios for Mustakim Hasan, Md Rakibul Islam (CBO), MD Siam Mahmud and MD Fardin Mazumder are placeholders: confirm wording | `data/site.js` → `team` |
+| Team: photos shown for Leadership & Operations only (8, in `public/team/`; originals in `docs/team-photos/`). Technology and Creative use initials cards by request. Bios for Mustakim Hasan, Md Rakibul Islam (CBO), Md Siam Mahmud and MD Fardin Mazumder are placeholders: confirm wording | `data/site.js` → `team` |
 | Client logos (names only for now: permission needed) | `ClientStrip.vue` |
 | Fully Promoted SEO figures: held until client approval | `data/site.js` → `work` |
 | Budget and timing ranges in the form are placeholders: confirm with management | `data/site.js` → `enquiry` |

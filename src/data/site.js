@@ -1118,6 +1118,7 @@ export const team = {
         { name: 'Biswajit Kumar Paul', photo: '/team/biswajit-kumar-paul.webp', role: 'VP Operations', bio: 'Supports operations, senior coordination and delivery.' },
         { name: 'MD Samiur Rahman Bhuiya', photo: '/team/samiur-rahman-bhuiya.webp', role: 'Chief Technology Officer', bio: 'Leads software engineering and platform/application delivery.' },
         { name: 'Md Rakibul Islam', photo: '/team/md-rakibul-islam.webp', role: 'Chief Business Officer', bio: 'Business development and commercial growth for Catch Global.' },
+        { name: 'Md. Saqib Rahman', photo: '/team/md-saqib-rahman.webp', role: 'Business Development Manager', bio: 'Business development, client relationships and new opportunities for Catch Global.' },
       ],
     },
     {
@@ -1125,7 +1126,7 @@ export const team = {
       label: 'Technology',
       people: [
         { name: 'Mostafa Musab Naveed', role: 'Software Engineer', bio: 'Backend engineering with experience in Python/Django and AI/system development.' },
-        { name: 'MD Siam Mahmud', role: 'Software Engineer', bio: 'Software/application development.' },
+        { name: 'Md Siam Mahmud', role: 'Software Engineer', bio: 'Software/application development.' },
         { name: 'Md Rakib Hasan', role: 'Software Engineer', bio: 'Software/application development support.' },
         { name: 'Tazkir Taher', role: 'Junior Software Developer', bio: 'Backend development, APIs and AI-powered product work, including QuickCV.' },
         { name: 'MD Fardin Mazumder', role: 'Product Analyst', bio: 'Product analysis, requirements and user-focused product planning.' },
@@ -1146,7 +1147,6 @@ export const team = {
       label: 'Business Development',
       people: [
         { name: 'Aditto Baidya Alok', role: 'Business Development Lead', bio: 'Leads business development and client partnerships.' },
-        { name: 'Md. Saqib Rahman', role: 'Business Development Manager', bio: 'Business development, client relationships and new opportunities for Catch Global.' },
         { name: 'Nusrat Jahan Nova', role: 'Project Coordinator', bio: 'Project coordination within the Business Development team.' },
         { name: 'Afrin Shanaz Asha', role: 'Project Coordinator', bio: 'Project coordination within the Business Development team.' },
         { name: 'Nure Sanjida', role: 'Project Coordinator', bio: 'Project coordination within the Business Development team.' },
